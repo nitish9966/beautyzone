@@ -1,0 +1,790 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Zone - Kovvur | Professional Beauty Training Academy</title>
+<meta name="description" content="Transform your passion into profession at Beauty Zone, Kovvur. Premier beauty training institute offering certified courses in cosmetology, makeup, hair styling & more."/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+body { 
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+h1, h2, h3 { font-family: 'Playfair Display', serif; }
+.hero-pattern {
+  background-color: #1a0612;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C276E' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.card-shine {
+  position: relative;
+  overflow: hidden;
+}
+.card-shine::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.6s;
+}
+.card-shine:hover::before {
+  transform: translateX(100%);
+}
+.floating {
+  animation: floating 3s ease-in-out infinite;
+}
+@keyframes floating {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.fade-in-up {
+  animation: fadeInUp 0.8s ease-out;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+<body class="bg-white">
+
+<!-- Header with Top Bar -->
+<div class="bg-gradient-to-r from-pink-900 to-purple-900 text-white py-2">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-wrap justify-between items-center text-sm">
+      <div class="flex items-center gap-4">
+        <a href="mailto:beautyzone@gmail.com" class="hover:text-pink-300 transition flex items-center gap-2">
+          <i class="las la-envelope"></i>
+          <span class="hidden sm:inline">beautyzone@gmail.com</span>
+        </a>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="hidden sm:inline">Follow Us:</span>
+        <a href="https://www.facebook.com/share/17EgR1unQJ/" target="_blank" class="hover:text-pink-300 transition"><i class="lab la-facebook-f text-lg"></i></a>
+        <a href="https://www.instagram.com/tejabeautyzone/" target="_blank" class="hover:text-pink-300 transition"><i class="lab la-instagram text-lg"></i></a>
+        <a href="https://www.youtube.com/channel/UCBmh-uOPav9qp2gN-Obctnw" target="_blank" class="hover:text-pink-300 transition"><i class="lab la-youtube text-lg"></i></a>
+        <a href="https://x.com/SolitaireB91825" target="_blank" class="hover:text-pink-300 transition"><i class="lab la-twitter text-lg"></i></a>
+        <a href="https://in.pinterest.com/beautyzone/" target="_blank" class="hover:text-pink-300 transition"><i class="lab la-pinterest text-lg"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Main Navigation -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-2 md:py-3">
+      <div class="flex items-center">
+        <svg viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg" class="h-14 md:h-16 lg:h-18 w-auto">
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#9C276E;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#6A1B47;stop-opacity:1" />
+            </linearGradient>
+            <style>
+              @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Montserrat:wght@300;400;500&amp;display=swap');
+              .main-text { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 52px; fill: url(#grad1); letter-spacing: -1px; }
+              .sub-text { font-family: 'Montserrat', sans-serif; font-weight: 300; font-size: 16px; fill: #6A1B47; letter-spacing: 6px; }
+              .accent { fill: none; stroke: url(#grad1); stroke-width: 2; }
+              .sparkle { fill: #9C276E; }
+            </style>
+          </defs>
+          <circle class="sparkle" cx="15" cy="35" r="2.5"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+          <circle class="sparkle" cx="8" cy="45" r="1.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></circle>
+          <text x="35" y="50" class="main-text">Beauty Zone</text>
+          <line x1="35" y1="60" x2="365" y2="60" class="accent" stroke-dasharray="4,4"/>
+          <text x="35" y="80" class="sub-text">ACADEMY</text>
+          <circle class="sparkle" cx="385" cy="35" r="2.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></circle>
+          <circle class="sparkle" cx="392" cy="45" r="1.5"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+          <g transform="translate(170, 90)">
+            <path d="M 0,0 Q 5,-8 10,0" class="accent" stroke-width="1.5"/>
+            <circle class="sparkle" cx="5" cy="-5" r="1.5"/>
+          </g>
+        </svg>
+      </div>
+      <div class="flex items-center gap-3 md:gap-6">
+        <a href="tel:+919949131311" class="flex items-center gap-2 bg-gradient-to-r from-pink-700 to-purple-700 text-white px-3 md:px-5 py-2 md:py-2.5 rounded-full hover:shadow-lg transition font-semibold text-sm md:text-base">
+          <i class="las la-phone text-lg md:text-xl"></i>
+          <span class="hidden md:inline">+91 9949131311</span>
+          <span class="md:hidden">Call</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section - New Layout -->
+<section class="hero-pattern py-16 md:py-24">
+  <div class="container mx-auto px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="text-white fade-in-up">
+          <div class="inline-block bg-pink-600/30 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+            <span class="text-pink-200 font-semibold">🌟 Premier Beauty Academy in Kovvur</span>
+          </div>
+          <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+            Transform Your <span class="text-pink-400">Beauty Dreams</span> Into Reality
+          </h1>
+          <p class="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed">
+            Master professional beauty skills with industry-certified training programs. From makeup artistry to cosmetology – start your successful career journey today!
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="https://docs.google.com/forms/d/1_nZzuR1IZ3e7ZNxeCxLGufwebqZjXWoiygcCJPnQeqs/viewform?edit_requested=true" target="_blank">
+            <button
+              class="bg-pink-600 hover:bg-pink-700 text-white px-8 py-4 rounded-full font-semibold text-lg shadow-xl hover:shadow-2xl transition">
+              Start Learning Today
+            </button>
+            </a>
+            <button onclick="document.getElementById('courses').scrollIntoView({behavior: 'smooth'})" 
+              class="bg-white/10 backdrop-blur-sm hover:bg-white/20 text-white px-8 py-4 rounded-full font-semibold text-lg border border-white/30 transition">
+              Explore Courses
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Form -->
+        <!-- <div class="bg-white rounded-3xl shadow-2xl p-6 md:p-8 floating">
+          <div class="text-center mb-6">
+            <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Begin Your Journey</h3>
+            <p class="text-gray-600">Register now for a free consultation</p>
+          </div>
+          <form action="action.php?action=insert" method="post" class="space-y-4">
+            <div>
+              <input type="text" name="student_name" placeholder="Your Full Name" required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-pink-600 focus:ring-0 outline-none transition">
+            </div>
+            <div>
+              <input type="tel" name="number" placeholder="Mobile Number" required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-pink-600 focus:ring-0 outline-none transition">
+            </div>
+            <div>
+              <input type="email" name="email" placeholder="Email Address" required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-pink-600 focus:ring-0 outline-none transition">
+            </div>
+            <div>
+              <select name="area" required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-pink-600 focus:ring-0 outline-none transition">
+                <option value="">Select Your Interest</option>
+                <option value="Beauty Therapy/Skin">Beauty Therapy/Skin</option>
+                <option value="Hair Dressing">Hair Dressing</option>
+                <option value="Makeup Artistry">Makeup Artistry</option>
+                <option value="Cosmetology">Cosmetology</option>
+                <option value="Nail Technician">Nail Technician</option>
+                <option value="Short Term Courses">Short Term Courses</option>
+              </select>
+            </div>
+            <button type="submit" 
+              class="w-full bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700 text-white py-4 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl transition">
+              Get Free Consultation
+            </button>
+          </form> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-16 bg-gradient-to-r from-pink-50 to-purple-50">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-pink-700 mb-2">500+</div>
+        <div class="text-gray-600 font-medium">Students Trained</div>
+      </div>
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-pink-700 mb-2">15+</div>
+        <div class="text-gray-600 font-medium">Expert Trainers</div>
+      </div>
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-pink-700 mb-2">20+</div>
+        <div class="text-gray-600 font-medium">Courses Offered</div>
+      </div>
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-pink-700 mb-2">95%</div>
+        <div class="text-gray-600 font-medium">Job Placement</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section - New Design -->
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="order-2 lg:order-1">
+          <div class="relative">
+            <div class="absolute -top-6 -left-6 w-32 h-32 bg-pink-200 rounded-full opacity-50"></div>
+            <div class="absolute -bottom-6 -right-6 w-40 h-40 bg-purple-200 rounded-full opacity-50"></div>
+            <img src="assets/imgs/aboutuslatest.jpg" alt="Beauty Zone Training" 
+              class="relative rounded-3xl shadow-2xl w-full object-cover">
+          </div>
+        </div>
+        <div class="order-1 lg:order-2">
+          <div class="inline-block bg-pink-100 text-pink-700 px-4 py-2 rounded-full mb-4 font-semibold">
+            About Beauty Zone
+          </div>
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            Where Passion Meets Professional Excellence
+          </h2>
+          <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+            Beauty Zone in Kovvur stands as a beacon of excellence in beauty education. We combine cutting-edge techniques with traditional expertise to create beauty professionals who excel in their craft.
+          </p>
+          <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+            Our state-of-the-art facilities, international curriculum, and experienced faculty ensure you receive world-class training that prepares you for a thriving career in the beauty industry.
+          </p>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <i class="las la-check text-white text-sm"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-900 mb-1">Industry-Certified Programs</h4>
+                <p class="text-gray-600">Nationally recognized certifications accepted worldwide</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <i class="las la-check text-white text-sm"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-900 mb-1">100% Practical Training</h4>
+                <p class="text-gray-600">Real-world experience with live projects and clients</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <i class="las la-check text-white text-sm"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-900 mb-1">Career Support</h4>
+                <p class="text-gray-600">Placement assistance and entrepreneurship guidance</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features Grid -->
+<section class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose Beauty Zone?</h2>
+      <p class="text-xl text-gray-600">Experience education that transforms careers and lives</p>
+    </div>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition card-shine">
+        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
+          <i class="las la-user-graduate text-3xl text-white"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Expert Faculty</h3>
+        <p class="text-gray-600 leading-relaxed">Learn from industry veterans with years of professional experience and teaching excellence.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition card-shine">
+        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
+          <i class="las la-hands-helping text-3xl text-white"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Hands-On Practice</h3>
+        <p class="text-gray-600 leading-relaxed">Extensive practical sessions with professional tools and real salon environment experience.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition card-shine">
+        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
+          <i class="las la-certificate text-3xl text-white"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Recognized Certification</h3>
+        <p class="text-gray-600 leading-relaxed">Industry-accepted certifications that open doors to opportunities nationwide.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition card-shine">
+        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
+          <i class="las la-tools text-3xl text-white"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Modern Equipment</h3>
+        <p class="text-gray-600 leading-relaxed">Training with latest professional-grade tools and beauty technology equipment.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition card-shine">
+        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
+          <i class="las la-business-time text-3xl text-white"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Flexible Schedules</h3>
+        <p class="text-gray-600 leading-relaxed">Weekday and weekend batches designed to fit your lifestyle and commitments.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition card-shine">
+        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
+          <i class="las la-briefcase text-3xl text-white"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-3">Job Placement</h3>
+        <p class="text-gray-600 leading-relaxed">Dedicated placement cell connecting students with top salons and beauty centers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Courses Section -->
+<section id="courses" class="py-20 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Professional Training Programs</h2>
+      <p class="text-xl text-gray-600">Comprehensive courses designed for aspiring beauty professionals</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-16">
+      <div class="bg-gradient-to-br from-pink-600 to-purple-600 rounded-3xl p-8 md:p-10 text-white shadow-2xl hover:shadow-3xl transition">
+        <div class="flex items-start gap-4 mb-6">
+          <div class="w-14 h-14 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center flex-shrink-0">
+            <i class="las la-award text-3xl"></i>
+          </div>
+          <div>
+            <h3 class="text-2xl md:text-3xl font-bold mb-2">Diploma Courses</h3>
+            <p class="text-pink-100">3-6 Month Programs</p>
+          </div>
+        </div>
+        <p class="text-lg leading-relaxed mb-6">
+          Foundation programs covering essential skills in skincare, hairdressing, makeup application, nail art, and professional grooming techniques.
+        </p>
+        <ul class="space-y-3">
+          <li class="flex items-center gap-2">
+            <i class="las la-check-circle"></i>
+            <span>Beginner to intermediate level training</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="las la-check-circle"></i>
+            <span>Industry-standard curriculum</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="las la-check-circle"></i>
+            <span>Certificate upon completion</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bg-gradient-to-br from-purple-600 to-pink-600 rounded-3xl p-8 md:p-10 text-white shadow-2xl hover:shadow-3xl transition">
+        <div class="flex items-start gap-4 mb-6">
+          <div class="w-14 h-14 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center flex-shrink-0">
+            <i class="las la-gem text-3xl"></i>
+          </div>
+          <div>
+            <h3 class="text-2xl md:text-3xl font-bold mb-2">Master Courses</h3>
+            <p class="text-purple-100">6-12 Month Programs</p>
+          </div>
+        </div>
+        <p class="text-lg leading-relaxed mb-6">
+          Advanced professional training in beauty therapy, cosmetology, makeup artistry with specialization options and business skills.
+        </p>
+        <ul class="space-y-3">
+          <li class="flex items-center gap-2">
+            <i class="las la-check-circle"></i>
+            <span>Advanced techniques & specializations</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="las la-check-circle"></i>
+            <span>International standards training</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="las la-check-circle"></i>
+            <span>Master certification & placement</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Course Categories -->
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 max-w-6xl mx-auto">
+      <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition cursor-pointer">
+        <img src="assets/imgs/beautylatest.jpg" alt="Beauty Therapy" class="w-full h-48 object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end p-4">
+          <h4 class="text-white font-bold text-lg">Beauty Therapy</h4>
+        </div>
+      </div>
+
+      <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition cursor-pointer">
+        <img src="assets/imgs/hairlatest2.jpg" alt="Hair Styling" class="w-full h-48 object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end p-4">
+          <h4 class="text-white font-bold text-lg">Hair Styling</h4>
+        </div>
+      </div>
+
+      <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition cursor-pointer">
+        <img src="assets/imgs/makeuplatest2.jpg" alt="Makeup Artistry" class="w-full h-48 object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end p-4">
+          <h4 class="text-white font-bold text-lg">Makeup Artistry</h4>
+        </div>
+      </div>
+
+      <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition cursor-pointer">
+        <img src="assets/imgs/skinlatest.jpg" alt="Skin Care" class="w-full h-48 object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end p-4">
+          <h4 class="text-white font-bold text-lg">Skin Care</h4>
+        </div>
+      </div>
+
+      <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition cursor-pointer">
+        <img src="assets/imgs/nailslatest.jpg" alt="Nail Technology" class="w-full h-48 object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end p-4">
+          <h4 class="text-white font-bold text-lg">Nail Technology</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-20 bg-gradient-to-br from-pink-50 to-purple-50">
+  <div class="container mx-auto px-4">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Success Stories</h2>
+      <p class="text-xl text-gray-600">Hear from our successful alumni</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white rounded-2xl p-8 shadow-lg">
+        <div class="flex items-center gap-2 mb-4">
+          <i class="las la-star text-yellow-400 text-xl"></i>
+          <i class="las la-star text-yellow-400 text-xl"></i>
+          <i class="las la-star text-yellow-400 text-xl"></i>
+          <i class="las la-star text-yellow-400 text-xl"></i>
+          <i class="las la-star text-yellow-400 text-xl"></i>
+        </div>
+        <p class="text-gray-700 italic mb-6 leading-relaxed">
+          "World-class training at Beauty Zone prepared me for the competitive beauty industry. The hands-on approach and modern techniques are unmatched!"
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-gradient-to-br from-pink-400 to-purple-400 rounded-full flex items-center justify-center text-white font-bold">
+            N
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-900">Neha Verma</h4>
+            <p class="text-gray-500 text-sm">Cosmetologist</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+        <p class="text-xl text-gray-600">Everything you need to know about our programs</p>
+      </div>
+
+      <div class="space-y-4">
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>What courses does Beauty Zone offer?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            Beauty Zone offers comprehensive Diploma and Master's courses in Beauty Therapy & Skin, Cosmetology, Hair Dressing, and Makeup Artistry. We also provide specialized programs in Men's Barbering and Advanced Nail Art to help students excel in the beauty industry.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>Who can enroll in these courses?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            Anyone passionate about beauty and wellness can join! No prior experience is required for our beginner-level courses. We welcome students from all backgrounds who want to build a career in the beauty industry.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>Are the courses industry-certified?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            Yes! All our courses come with industry-recognized certifications that are valued by employers across the beauty sector. Our certifications open doors to opportunities nationwide.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>Do you provide practical training?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            Absolutely! We emphasize hands-on training with the latest professional tools, equipment, and real-world salon experience. Our students work on live projects and clients to gain practical expertise.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>What is the duration of the courses?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            Course duration varies based on the program. Diploma courses typically take 3-6 months, while Master's courses range from 6-12 months. We also offer short-term specialized courses for specific skills.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>Do you offer job placement assistance?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            Yes! Our dedicated placement cell helps students with job placements, internships, and career guidance in the beauty industry. We have strong connections with leading salons and beauty centers.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>What are the class timings?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            We offer flexible class schedules including weekday and weekend batches to accommodate different lifestyles and commitments. Contact us to find a schedule that works best for you.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>Where is Beauty Zone located?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            Beauty Zone is conveniently located at Bolla vari street, Near Bus Stop, Kovvur-534350. We are easily accessible by public transportation.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 rounded-2xl overflow-hidden">
+          <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-lg text-gray-900 hover:bg-gray-100 transition">
+            <span>How can I enroll in a course?</span>
+            <i class="las la-angle-down text-2xl group-open:rotate-180 transition-transform"></i>
+          </summary>
+          <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+            Enrolling is easy! Simply call us at +91 9949131311, fill out the contact form on this page, or visit our academy in person. Our team will guide you through the enrollment process and answer any questions.
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="enrollForm" class="py-20 bg-gradient-to-br from-gray-50 to-purple-50">
+  <div class="container mx-auto px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-5 gap-12">
+        <!-- Contact Info -->
+        <div class="lg:col-span-2">
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Let's Connect</h2>
+          <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+            Ready to start your beauty career journey? Reach out to us and let's discuss how we can help you achieve your goals.
+          </p>
+
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-14 h-14 bg-gradient-to-br from-pink-600 to-purple-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                <i class="las la-map-marker text-2xl text-white"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-1 text-lg">Visit Us</h4>
+                <p class="text-gray-600">Bolla vari street, Near Bus Stop<br>Kovvur-534350</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-14 h-14 bg-gradient-to-br from-pink-600 to-purple-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                <i class="las la-phone text-2xl text-white"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-1 text-lg">Call Us</h4>
+                <a href="tel:+919949131311" class="text-gray-600 hover:text-pink-600 transition">+91 9949131311</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-14 h-14 bg-gradient-to-br from-pink-600 to-purple-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                <i class="las la-envelope text-2xl text-white"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-1 text-lg">Email Us</h4>
+                <a href="mailto:beautyzone@gmail.com" class="text-gray-600 hover:text-pink-600 transition">beautyzone@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <!-- <div class="lg:col-span-3">
+          <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-10">
+            <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Request a Callback</h3>
+            <p class="text-gray-600 mb-8">Fill in your details and we'll get back to you shortly</p>
+
+            <form action="action.php?action=insert" method="post" class="space-y-5">
+              <div>
+                <label class="block text-gray-700 font-medium mb-2">Full Name *</label>
+                <input type="text" name="student_name" required
+                  class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-pink-600 focus:ring-0 outline-none transition">
+              </div>
+
+              <div>
+                <label class="block text-gray-700 font-medium mb-2">Mobile Number *</label>
+                <input type="tel" name="number" required
+                  class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-pink-600 focus:ring-0 outline-none transition">
+              </div>
+
+              <div>
+                <label class="block text-gray-700 font-medium mb-2">Email Address *</label>
+                <input type="email" name="email" required
+                  class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-pink-600 focus:ring-0 outline-none transition">
+              </div>
+
+              <div>
+                <label class="block text-gray-700 font-medium mb-2">Course Interest *</label>
+                <select name="area" required
+                  class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-pink-600 focus:ring-0 outline-none transition">
+                  <option value="">Select a course</option>
+                  <option value="Beauty Therapy/Skin">Beauty Therapy/Skin</option>
+                  <option value="Hair Dressing">Hair Dressing</option>
+                  <option value="Makeup Artistry">Makeup Artistry</option>
+                  <option value="Cosmetology">Cosmetology</option>
+                  <option value="Nail Technician">Nail Technician</option>
+                  <option value="Short Term Courses">Short Term Courses</option>
+                </select>
+              </div>
+
+              <button type="submit" 
+                class="w-full bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700 text-white py-4 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl transition">
+                Submit Request
+              </button>
+            </form> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map Section -->
+<section class="h-96">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d61041.66362026205!2d81.69155846393895!3d17.0185692008436!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a37a5508cac0fdd%3A0x56a3e0e90ca8f93b!2sBeauty%20zone!5e0!3m2!1sen!2sin!4v1759726382724!5m2!1sen!2sin" class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+
+<!-- Footer - Centered Design -->
+<footer class="bg-gray-900 text-white py-12">
+  <div class="container mx-auto px-4">
+    <div class="max-w-4xl mx-auto">
+      <!-- Logo and Tagline -->
+      <div class="text-center mb-8">
+        <h3 class="text-2xl font-bold mb-2">Beauty Zone</h3>
+        <p class="text-gray-400">Transforming Passion into Professional Excellence</p>
+      </div>
+
+      <!-- Social Media Icons -->
+      <div class="flex justify-center items-center gap-4 mb-8">
+        <a href="https://www.facebook.com/share/17EgR1unQJ/" target="_blank" 
+          class="w-12 h-12 bg-gray-800 hover:bg-pink-600 rounded-full flex items-center justify-center transition">
+          <i class="lab la-facebook-f text-xl"></i>
+        </a>
+        <a href="https://www.instagram.com/tejabeautyzone/" target="_blank" 
+          class="w-12 h-12 bg-gray-800 hover:bg-pink-600 rounded-full flex items-center justify-center transition">
+          <i class="lab la-instagram text-xl"></i>
+        </a>
+        <a href="https://www.youtube.com/channel/UCBmh-uOPav9qp2gN-Obctnw" target="_blank" 
+          class="w-12 h-12 bg-gray-800 hover:bg-pink-600 rounded-full flex items-center justify-center transition">
+          <i class="lab la-youtube text-xl"></i>
+        </a>
+        <a href="https://x.com/SolitaireB91825" target="_blank" 
+          class="w-12 h-12 bg-gray-800 hover:bg-pink-600 rounded-full flex items-center justify-center transition">
+          <i class="lab la-twitter text-xl"></i>
+        </a>
+        <a href="https://in.pinterest.com/beautyzone/" target="_blank" 
+          class="w-12 h-12 bg-gray-800 hover:bg-pink-600 rounded-full flex items-center justify-center transition">
+          <i class="lab la-pinterest text-xl"></i>
+        </a>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="flex flex-wrap justify-center gap-8 mb-8 text-center">
+        <div>
+          <p class="text-gray-400 text-sm mb-1">Call Us</p>
+          <a href="tel:+919949131311" class="hover:text-pink-400 transition">+91 9949131311</a>
+        </div>
+        <div>
+          <p class="text-gray-400 text-sm mb-1">Email Us</p>
+          <a href="mailto:beautyzone@gmail.com" class="hover:text-pink-400 transition">beautyzone@gmail.com</a>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center pt-8 border-t border-gray-800">
+        <p class="text-gray-400">© 2025 Beauty Zone, Kovvur. All Rights Reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919949131311?text=Hi,%20I%20want%20to%20know%20more%20about%20Beauty%20Zone%20courses" 
+  target="_blank" 
+  class="fixed bottom-6 left-6 z-50 w-16 h-16 bg-green-500 hover:bg-green-600 rounded-full shadow-2xl flex items-center justify-center transition hover:scale-110 group">
+  <svg class="w-9 h-9 text-white" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+  <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full animate-ping"></span>
+</a>
+
+<!-- Back to Top Button -->
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+  class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-pink-600 hover:bg-pink-700 text-white rounded-full shadow-2xl flex items-center justify-center transition opacity-0 pointer-events-none hover:scale-110" 
+  id="backToTop">
+  <i class="las la-arrow-up text-2xl"></i>
+</button>
+
+<script>
+// Back to top button visibility
+window.addEventListener('scroll', function() {
+  const backToTop = document.getElementById('backToTop');
+  if (window.scrollY > 400) {
+    backToTop.classList.remove('opacity-0', 'pointer-events-none');
+    backToTop.classList.add('opacity-100');
+  } else {
+    backToTop.classList.add('opacity-0', 'pointer-events-none');
+    backToTop.classList.remove('opacity-100');
+  }
+});
+
+// Smooth scroll for all anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
